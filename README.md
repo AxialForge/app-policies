@@ -9,12 +9,14 @@ Served by GitHub Pages from `main`, repo root.
 
 - [Home](https://axialforge.github.io/app-policies/)
 - [Pagemark privacy policy](https://axialforge.github.io/app-policies/pagemark/)
+- [Kept privacy policy](https://axialforge.github.io/app-policies/kept/) and [Kept support](https://axialforge.github.io/app-policies/kept/support/)
 - [Terms of Service](https://axialforge.github.io/app-policies/terms/)
 - [Contact](https://axialforge.github.io/app-policies/contact/)
 
 | App | Policy URL path |
 |---|---|
 | Pagemark | `/pagemark/` |
+| Kept | `/kept/` (support at `/kept/support/`) |
 
 Full URL pattern: `https://<owner>.github.io/<repo>/<slug>/`
 
